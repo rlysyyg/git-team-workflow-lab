@@ -1,2 +1,7 @@
 # git-team-workflow-lab
 Public practice lab for branch protection, pull requests, and review
+
+## Branch naming
+
+- `feature/git-101-branch-guide` for a planned change.
+- `fix/git-102-correct-typo` for a bug fix.
