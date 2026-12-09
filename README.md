@@ -13,4 +13,4 @@ Public practice lab for branch protection, pull requests, and review
 
 ## Starting a task
 
-Check that your working tree is clean, then update main before creating a feature branch.
+Check that your working tree is clean, then switch to main and pull the latest changes before creating a feature branch.
