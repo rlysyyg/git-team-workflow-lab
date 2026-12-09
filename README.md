@@ -13,4 +13,4 @@ Public practice lab for branch protection, pull requests, and review
 
 ## Starting a task
 
-Pull the latest main before creating a feature branch.
+Switch to main and pull the latest changes before creating a feature branch.
