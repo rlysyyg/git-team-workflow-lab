@@ -5,3 +5,8 @@ Public practice lab for branch protection, pull requests, and review
 
 - `feature/git-101-branch-guide` for a planned change.
 - `fix/git-102-correct-typo` for a bug fix.
+
+## Pull request checklist
+
+- Summarize the change.
+- Describe how you verified it.
