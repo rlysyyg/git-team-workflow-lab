@@ -10,3 +10,7 @@ Public practice lab for branch protection, pull requests, and review
 
 - Summarize the change.
 - Describe how you verified it.
+
+## Starting a task
+
+Pull the latest main before creating a feature branch.
