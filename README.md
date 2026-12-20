@@ -9,7 +9,7 @@ Public practice lab for branch protection, pull requests, and review
 ## Pull request checklist
 
 - Summarize the change.
-- Describe how you verified it.
+- Describe how you verified it and specify the test environment.
 
 ## Starting a task
 
