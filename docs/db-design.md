@@ -1,4 +1,4 @@
-# Inspection records - revision 1
+# Inspection records - revision 2
 
 Table: `inspection_record`
 
@@ -6,6 +6,6 @@ Table: `inspection_record`
 | --- | --- | --- | --- |
 | inspection_id | BIGINT | Yes | Primary key |
 | lot_no | VARCHAR(20) | Yes | Production lot number |
-| result | VARCHAR(8) | Yes | PASS or FAIL |
+| inspection_result | VARCHAR(8) | Yes | PASS or FAIL |
 
 SUP-113: Draft a query returning the lot number and result for failed inspections.
